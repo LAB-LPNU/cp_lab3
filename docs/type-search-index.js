@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html","k":"18"},{"p":"ki_305.batiukov.lab3","l":"App"},{"p":"ki_305.batiukov.lab3","l":"Dockable","k":"10"},{"p":"ki_305.batiukov.lab3","l":"ReusableSpaceship"},{"p":"ki_305.batiukov.lab3","l":"Spaceship"}];updateSearchResults();
